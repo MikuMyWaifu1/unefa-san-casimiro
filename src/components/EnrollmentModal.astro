@@ -1,0 +1,54 @@
+---
+// EnrollmentModal.astro
+---
+<!-- Enrollment Modal -->
+<dialog class="w-full max-w-md bg-surface-white text-on-surface p-0 m-4 sm:m-auto rounded-xl" id="enrollment-modal">
+    <div class="bg-surface-container-low px-6 py-4 border-b border-border-subtle flex justify-between items-center rounded-t-xl">
+        <h3 class="font-headline-sm text-headline-sm text-primary m-0">Inscripciones Pregrado</h3>
+        <button aria-label="Cerrar modal" class="text-on-surface-variant hover:text-error transition-colors p-1" onclick="document.getElementById('enrollment-modal').close()">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+    </div>
+    <form class="p-6 flex flex-col gap-4" onsubmit="event.preventDefault(); document.getElementById('enrollment-modal').close(); alert('Solicitud enviada exitosamente.');">
+        <!-- ID Field -->
+        <div class="flex flex-col gap-1">
+            <label class="font-label-sm text-label-sm text-on-surface" for="cedula">Cédula de Identidad</label>
+            <input class="font-body-md text-body-md bg-surface-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-shadow" id="cedula" name="cedula" placeholder="V-12345678" required="" type="text"/>
+        </div>
+        <!-- Name Field -->
+        <div class="flex flex-col gap-1">
+            <label class="font-label-sm text-label-sm text-on-surface" for="nombre">Nombre Completo</label>
+            <input class="font-body-md text-body-md bg-surface-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-shadow" id="nombre" name="nombre" placeholder="Nombres y Apellidos" required="" type="text"/>
+        </div>
+        <!-- Email Field -->
+        <div class="flex flex-col gap-1">
+            <label class="font-label-sm text-label-sm text-on-surface" for="email">Correo Electrónico</label>
+            <input class="font-body-md text-body-md bg-surface-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-shadow" id="email" name="email" placeholder="correo@ejemplo.com" required="" type="email"/>
+        </div>
+        <!-- Phone Field -->
+        <div class="flex flex-col gap-1">
+            <label class="font-label-sm text-label-sm text-on-surface" for="telefono">Teléfono Celular</label>
+            <input class="font-body-md text-body-md bg-surface-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-shadow" id="telefono" name="telefono" placeholder="0412-1234567" required="" type="tel"/>
+        </div>
+        <!-- Career Select -->
+        <div class="flex flex-col gap-1">
+            <label class="font-label-sm text-label-sm text-on-surface" for="carrera">Carrera de Interés</label>
+            <select class="font-body-md text-body-md bg-surface-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-shadow appearance-none" id="carrera" name="carrera" required="">
+                <option disabled="" selected="" value="">Seleccione una opción</option>
+                <option value="ing_sistemas">Ingeniería de Sistemas</option>
+                <option value="ing_mecanica">Ingeniería Mecánica</option>
+                <option value="lic_admin">Administración y Gestión Municipal</option>
+                <option value="lic_economia">Economía Social</option>
+                <option value="tsu_sistemas">Análisis y Diseño de Sistemas</option>
+            </select>
+        </div>
+        <div class="mt-4 pt-4 border-t border-border-subtle flex justify-end gap-3">
+            <button class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-4 py-2" onclick="document.getElementById('enrollment-modal').close()" type="button">
+                Cancelar
+            </button>
+            <button class="bg-secondary text-on-secondary font-label-md text-label-md px-6 py-2 rounded shadow-sm hover:bg-secondary-container transition-colors" type="submit">
+                Enviar Solicitud
+            </button>
+        </div>
+    </form>
+</dialog>

@@ -25,3 +25,5 @@ pnpm-debug.log*
 
 # agents directory
 .atl/
+.agents/
+skills-lock.json

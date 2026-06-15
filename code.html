@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>UNEFA - Extensión San Casimiro | Inicio</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration (Design System) -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#3e2800",
+                        "inverse-primary": "#abc7ff",
+                        "primary-fixed": "#d7e2ff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "error": "#ba1a1a",
+                        "on-background": "#191c1d",
+                        "primary-container": "#002b5e",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary-fixed": "#281900",
+                        "on-primary-container": "#7694cd",
+                        "outline-variant": "#c4c6d1",
+                        "primary-fixed-dim": "#abc7ff",
+                        "surface-white": "#FFFFFF",
+                        "surface-dim": "#d9dadb",
+                        "secondary-fixed": "#d4e3ff",
+                        "text-muted": "#4B5563",
+                        "surface-tint": "#3f5e94",
+                        "surface-container-low": "#f3f4f5",
+                        "secondary": "#005fae",
+                        "surface-variant": "#e1e3e4",
+                        "on-secondary-fixed-variant": "#004785",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#51a0ff",
+                        "tertiary-fixed-dim": "#ffba3b",
+                        "on-tertiary-container": "#c48800",
+                        "on-surface": "#191c1d",
+                        "tertiary": "#231500",
+                        "background": "#f8f9fa",
+                        "surface-container": "#edeeef",
+                        "on-error-container": "#93000a",
+                        "outline": "#747780",
+                        "on-secondary-fixed": "#001c3a",
+                        "border-subtle": "#E5E7EB",
+                        "tertiary-fixed": "#ffdead",
+                        "surface": "#f8f9fa",
+                        "on-primary-fixed": "#001b3f",
+                        "surface-bright": "#f8f9fa",
+                        "on-tertiary-fixed-variant": "#604100",
+                        "text-main": "#111827",
+                        "on-primary-fixed-variant": "#26467a",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#003666",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2e3132",
+                        "primary": "#001738",
+                        "on-surface-variant": "#43474f",
+                        "secondary-fixed-dim": "#a5c8ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-xs": "0.5rem",
+                        "stack-xl": "4rem",
+                        "margin-mobile": "1rem",
+                        "container-max": "1280px",
+                        "margin-desktop": "2.5rem",
+                        "gutter": "1.5rem",
+                        "stack-md": "1.5rem"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(229, 231, 235, 0.5);
+        }
+        
+        /* Modal Styles */
+        dialog::backdrop {
+            background: rgba(0, 23, 56, 0.8);
+            backdrop-filter: blur(4px);
+        }
+        dialog {
+            margin: auto;
+            border: none;
+            border-radius: 0.5rem;
+            padding: 0;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md antialiased relative">
+<!-- TopNavBar -->
+<header class="bg-primary dark:bg-primary shadow-md w-full sticky top-0 z-50 border-b-4 border-tertiary">
+<div class="flex justify-between items-center px-margin-desktop w-full max-w-container-max mx-auto h-20">
+<!-- Brand -->
+<a class="font-headline-md text-headline-md font-bold text-surface-white flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">school</span>
+                UNEFA San Casimiro
+            </a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex gap-gutter items-center">
+<!-- Active Link -->
+<a class="font-label-md text-label-md text-tertiary-fixed border-b-2 border-tertiary-fixed pb-1 opacity-80 scale-95 transition-all" href="#">Inicio</a>
+<!-- Inactive Links -->
+<a class="font-label-md text-label-md text-surface-white font-medium hover:text-tertiary-fixed transition-colors duration-200" href="#">Institución</a>
+<a class="font-label-md text-label-md text-surface-white font-medium hover:text-tertiary-fixed transition-colors duration-200" href="#">Oferta Académica</a>
+</nav>
+<!-- Trailing Action (Desktop) -->
+<div class="hidden md:block">
+<button class="bg-tertiary text-on-tertiary-container font-label-md text-label-md px-6 py-2 rounded font-bold hover:bg-tertiary-fixed transition-colors" onclick="document.getElementById('enrollment-modal').showModal()">
+                    Inscripciones
+                </button>
+</div>
+<!-- Mobile Menu Button -->
+<button class="md:hidden text-surface-white p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full min-h-[819px] flex items-center justify-center overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center bg-no-repeat" data-alt="A grand, modern university campus courtyard viewed from a low angle, bathed in bright, optimistic morning sunlight. The architecture features clean lines, white stone facades, and expansive glass windows reflecting the clear blue sky. In the foreground, blurred figures of students walk purposefully across a pristine plaza. The overall mood is academic, progressive, and inspiring, emphasizing a formal, structured environment typical of a prestigious institution." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAIKTom4v8J_RTma0e-IPTn_U4sYzD50IY_AGPil3tFpjUY-l8b1gIiF0b9OYBe05wGP0cdHGawH3nFLVWJ7BIZFJTeD2EO3OqJPZJ_I6epRQWlcFjQMvzwyGMyzF2t4XZBZ4gHjpY35iNbC5OkaCZ_ONv0JtPxk2Fz1LzNNKVrV0-3p_sqjvoKNNYjogSpJhZJ4wBDAirI_iRQF6n-UxT0i9WFOVSzVlPNI87C3LTUT4UDnANo1axZu8bymyaZWs69hrvmlRWWDCk');">
+<div class="absolute inset-0 bg-primary/70 mix-blend-multiply"></div>
+</div>
+<!-- Content Container -->
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center flex flex-col items-center">
+<h1 class="font-headline-xl text-headline-xl text-surface-white mb-stack-xs drop-shadow-lg">
+                    Excelencia Educativa,
+                </h1>
+<h2 class="font-headline-lg text-headline-lg text-tertiary-fixed mb-stack-md drop-shadow-md">
+                    Abierta al Pueblo
+                </h2>
+<p class="font-body-lg text-body-lg text-surface-container-high max-w-2xl mx-auto mb-stack-xl drop-shadow">
+                    Formando líderes con saberes científicos, tecnológicos y humanistas para el desarrollo integral de la Nación.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center">
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-8 py-3 rounded shadow-md hover:bg-secondary-container transition-colors flex items-center justify-center gap-2 w-full sm:w-auto">
+                        Ver Carreras
+                        <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+</button>
+<button class="bg-tertiary text-on-tertiary-container border-2 border-tertiary font-label-md text-label-md px-8 py-3 rounded shadow-md hover:bg-surface-white transition-colors w-full sm:w-auto" onclick="document.getElementById('enrollment-modal').showModal()">
+                        Inscribirme
+                    </button>
+</div>
+</div>
+</section>
+<!-- Institutional Section (Bento-style layout) -->
+<section class="py-stack-xl bg-surface">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-stack-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary">Nuestra Institución</h2>
+<div class="w-16 h-1 bg-tertiary mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Mission Card -->
+<div class="bg-surface-white p-8 rounded-xl border border-border-subtle shadow-sm hover:shadow-md transition-shadow flex flex-col h-full">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">flag</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Misión</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                            Formar ciudadanos corresponsables con la seguridad y Defensa Integral de la Nación, comprometidos con la Revolución Bolivariana, con competencias emancipadoras y humanistas.
+                        </p>
+</div>
+<!-- Vision Card -->
+<div class="bg-surface-white p-8 rounded-xl border border-border-subtle shadow-sm hover:shadow-md transition-shadow flex flex-col h-full">
+<div class="w-12 h-12 bg-tertiary-fixed-dim rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings: 'FILL' 1;">visibility</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Visión</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                            Ser la primera universidad socialista reconocida por su Excelencia Educativa, líder en saberes humanistas, científicos, tecnológicos y militares.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Dynamic Announcement Grid -->
+<section class="py-stack-xl bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex justify-between items-end mb-stack-md">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Noticias San Casimiro</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Últimas actualizaciones y eventos</p>
+</div>
+<a class="hidden md:flex font-label-md text-label-md text-secondary items-center gap-1 hover:underline" href="#">
+                        Ver todas
+                        <span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Announcement Card 1 -->
+<div class="bg-surface-white rounded-lg border border-border-subtle overflow-hidden flex flex-col group">
+<div class="h-48 bg-surface-container overflow-hidden relative">
+<!-- Placeholder pattern for news image -->
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary-fixed to-primary-container opacity-20"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-6xl text-primary opacity-50">menu_book</span>
+</div>
+<span class="absolute top-4 left-4 bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded font-label-sm text-label-sm uppercase tracking-wider">
+                                Académico
+                            </span>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-secondary transition-colors">Inicio de Semestre</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-4">
+                                    Se informa a toda la comunidad estudiantil que el inicio de actividades académicas para el nuevo período comenzará en la fecha pautada.
+                                </p>
+</div>
+<div class="flex items-center text-on-surface-variant font-label-sm text-label-sm gap-2 mt-auto">
+<span class="material-symbols-outlined" style="font-size: 16px;">calendar_today</span>
+<span>Hace 2 días</span>
+</div>
+</div>
+</div>
+<!-- Announcement Card 2 -->
+<div class="bg-surface-white rounded-lg border border-border-subtle overflow-hidden flex flex-col group">
+<div class="h-48 bg-surface-container overflow-hidden relative">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-tertiary-fixed to-tertiary-container opacity-20"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-6xl text-tertiary opacity-50">badge</span>
+</div>
+<span class="absolute top-4 left-4 bg-surface-variant text-on-surface-variant px-3 py-1 rounded font-label-sm text-label-sm uppercase tracking-wider border border-border-subtle">
+                                Administrativo
+                            </span>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-secondary transition-colors">Proceso de Carnetización</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-4">
+                                    Inicia la jornada especial de actualización y emisión de carnets estudiantiles para nuevo ingreso y regulares.
+                                </p>
+</div>
+<div class="flex items-center text-on-surface-variant font-label-sm text-label-sm gap-2 mt-auto">
+<span class="material-symbols-outlined" style="font-size: 16px;">calendar_today</span>
+<span>Hace 4 días</span>
+</div>
+</div>
+</div>
+<!-- Announcement Card 3 -->
+<div class="bg-surface-white rounded-lg border border-border-subtle overflow-hidden flex flex-col group">
+<div class="h-48 bg-surface-container overflow-hidden relative">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-inverse-primary to-primary-container opacity-20"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-6xl text-primary opacity-50">diversity_3</span>
+</div>
+<span class="absolute top-4 left-4 bg-error-container text-on-error-container px-3 py-1 rounded font-label-sm text-label-sm uppercase tracking-wider">
+                                Comunidad
+                            </span>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2 group-hover:text-secondary transition-colors">Jornada de Servicio Comunitario</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3 mb-4">
+                                    Convocatoria abierta para la inscripción de proyectos de servicio comunitario orientados al municipio San Casimiro.
+                                </p>
+</div>
+<div class="flex items-center text-on-surface-variant font-label-sm text-label-sm gap-2 mt-auto">
+<span class="material-symbols-outlined" style="font-size: 16px;">calendar_today</span>
+<span>Hace 1 semana</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 text-center md:hidden">
+<a class="font-label-md text-label-md text-secondary border border-secondary px-4 py-2 rounded inline-block" href="#">Ver todas las noticias</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-primary-container full-width bg-primary dark:bg-primary-container flat no shadows">
+<div class="flex flex-col md:flex-row justify-between items-start gap-gutter px-margin-desktop py-stack-xl max-w-container-max mx-auto">
+<!-- Brand & Copyright -->
+<div class="flex flex-col gap-4">
+<div class="font-headline-sm text-headline-sm font-bold text-surface-white flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">school</span>
+                     UNEFA San Casimiro
+                </div>
+<p class="font-body-sm text-body-sm text-on-primary dark:text-on-primary-container max-w-xs text-surface-variant">
+                    © 2024 UNEFA - Extensión San Casimiro. Todos los derechos reservados.
+                </p>
+</div>
+<!-- Links -->
+<nav class="flex flex-wrap gap-x-8 gap-y-4">
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-surface-white transition-colors" href="#">Contacto</a>
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-surface-white transition-colors" href="#">Ubicación</a>
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-surface-white transition-colors" href="#">Mapa del Sitio</a>
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-surface-white transition-colors" href="#">Privacidad</a>
+</nav>
+</div>
+</footer>
+<!-- Enrollment Modal -->
+<dialog class="w-full max-w-md bg-surface-white text-on-surface p-0 m-4 sm:m-auto rounded-xl" id="enrollment-modal">
+<div class="bg-surface-container-low px-6 py-4 border-b border-border-subtle flex justify-between items-center rounded-t-xl">
+<h3 class="font-headline-sm text-headline-sm text-primary m-0">Inscripciones Pregrado</h3>
+<button aria-label="Cerrar modal" class="text-on-surface-variant hover:text-error transition-colors p-1" onclick="document.getElementById('enrollment-modal').close()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<form class="p-6 flex flex-col gap-4" onsubmit="event.preventDefault(); document.getElementById('enrollment-modal').close(); alert('Solicitud enviada exitosamente.');">
+<!-- ID Field -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface" for="cedula">Cédula de Identidad</label>
+<input class="font-body-md text-body-md bg-surface-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-shadow" id="cedula" name="cedula" placeholder="V-12345678" required="" type="text"/>
+</div>
+<!-- Name Field -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface" for="nombre">Nombre Completo</label>
+<input class="font-body-md text-body-md bg-surface-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-shadow" id="nombre" name="nombre" placeholder="Nombres y Apellidos" required="" type="text"/>
+</div>
+<!-- Email Field -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface" for="email">Correo Electrónico</label>
+<input class="font-body-md text-body-md bg-surface-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-shadow" id="email" name="email" placeholder="correo@ejemplo.com" required="" type="email"/>
+</div>
+<!-- Phone Field -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface" for="telefono">Teléfono Celular</label>
+<input class="font-body-md text-body-md bg-surface-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-shadow" id="telefono" name="telefono" placeholder="0412-1234567" required="" type="tel"/>
+</div>
+<!-- Career Select -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface" for="carrera">Carrera de Interés</label>
+<select class="font-body-md text-body-md bg-surface-white border border-outline-variant rounded p-3 focus:ring-2 focus:ring-secondary focus:border-secondary outline-none transition-shadow appearance-none" id="carrera" name="carrera" required="">
+<option disabled="" selected="" value="">Seleccione una opción</option>
+<option value="ing_sistemas">Ingeniería de Sistemas</option>
+<option value="ing_agronomica">Ingeniería Agronómica</option>
+<option value="lic_admin">Licenciatura en Administración</option>
+<option value="tsu_enfermeria">TSU en Enfermería</option>
+</select>
+</div>
+<div class="mt-4 pt-4 border-t border-border-subtle flex justify-end gap-3">
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-4 py-2" onclick="document.getElementById('enrollment-modal').close()" type="button">
+                    Cancelar
+                </button>
+<button class="bg-secondary text-on-secondary font-label-md text-label-md px-6 py-2 rounded shadow-sm hover:bg-secondary-container transition-colors" type="submit">
+                    Enviar Solicitud
+                </button>
+</div>
+</form>
+</dialog>
+</body></html>
